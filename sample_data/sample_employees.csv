@@ -1,0 +1,22 @@
+employee_id,name,department,salary,join_date,email
+E1001,Arun Kumar,Engineering,55000,2021-03-15,arun.kumar@company.com
+E1002,Priya Sharma,Marketing,48000,2020-07-22,priya.sharma@company.com
+E1003,Rahul Verma,Engineering,62000,2019-11-01,rahul.verma@company.com
+E1004,Sneha Reddy,,51000,2022-01-10,sneha.reddy@company.com
+E1005,Vikram Singh,Sales,2500000,2021-06-18,vikram.singh@company.com
+E1006,Anjali Nair,Engineering,,2020-09-05,anjali.nair@company.com
+E1007,Karan Mehta,Marketing,49500,15-02-2022,karan.mehta@company.com
+E1008,Divya Iyer,Sales,53000,2021-12-25,divya.iyer@company.com
+E1009,Rohan Das,Engineering,60000,2019-08-14,rohan.das
+E1010,Neha Gupta,HR,47000,2022-03-30,neha.gupta@company.com
+E1001,Arun Kumar,Engineering,55000,2021-03-15,arun.kumar@company.com
+E1011,Suresh Patel,Sales,52500,2020-10-09,suresh.patel@company.com
+E1012,Kavya Krishnan,HR,46500,2021-04-17,kavya.krishnan@company.com
+E1013,Manoj Tiwari,Engineering,580000,2022-02-11,manoj.tiwari@company.com
+E1014,Pooja Joshi,Marketing,,2021-09-23,pooja.joshi@company.com
+E1015,Aditya Rao,Sales,51500,2020-05-06,aditya.rao@company.com
+E1016,Meera Pillai,Engineering,59000,2019-12-19,meera.pillai@company.com
+E1017,Sanjay Bhatt,HR,45000,2022-06-01,sanjay.bhatt@company.com
+E1018,Lakshmi Menon,Marketing,50000,2021-08-08,lakshmi.menon@company.com
+E1019,Deepak Chawla,Sales,,2020-02-27,deepak.chawla@company.com
+E1020,Ritu Agarwal,Engineering,61000,2019-10-15,ritu.agarwal@company.com
